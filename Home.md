@@ -8,12 +8,12 @@ A pageflow engine for Symfony applications
 
 ## Features
 
-* Annotation-based page flow configuration
+* Annotation-based page flow definition
 * Conversation management
 * Access-controlled actions
 * Conversation-scoped properties
 * User-defined methods to be called immediately after a conversation has started
-* Multiple browser windows or tabs
+* Support for multiple browser windows or tabs
 
 ## Requirements
 
@@ -38,14 +38,13 @@ A pageflow engine for Symfony applications
 First, add the dependency to `phpmentors/pageflower-bundle` into your `composer.json` file as the following:
 
 ```
-composer require phpmentors/pageflower-bundle "1.0.*"
+composer require phpmentors/pageflower-bundle "1.1.*"
 ```
 
 Second, add `PHPMentorsPageflowerBundle` into your bundles to register in `AppKernel::registerBundles()` as the following:
 
 ```php
 ...
- 
 class AppKernel extends Kernel
 {
     public function registerBundles()
@@ -79,7 +78,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2014 KUBO Atsuhiro, All rights reserved.
+Copyright (c) 2014-2015 KUBO Atsuhiro, All rights reserved.
 
 ## License
 
