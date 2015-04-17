@@ -58,18 +58,18 @@ class AppKernel extends Kernel
 
 ## Documentation
 
-* [Release Notes](https://github.com/phpmentors/pageflower-bundle/releases)
+* [Release Notes](https://github.com/phpmentors-jp/pageflower-bundle/releases)
 
 ## Source
 
 ### Browse Source Code
 
-[Browse Source Code](https://github.com/phpmentors/pageflower-bundle)
+[Browse Source Code](https://github.com/phpmentors-jp/pageflower-bundle)
 
 ### Git Access
 
 ```console
-git clone https://github.com/phpmentors/pageflower-bundle.git
+git clone https://github.com/phpmentors-jp/pageflower-bundle.git
 ```
 
 ## Support
