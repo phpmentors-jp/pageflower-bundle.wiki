@@ -20,17 +20,17 @@ A pageflow engine for Symfony applications
 * PHP `5.3.9` or greater
 * [Doctrine Annotations](http://doctrine-common.readthedocs.org/en/latest/reference/annotations.html) `1.0` or greater
 * [Domain Kata](https://github.com/phpmentors-jp/domain-kata/wiki) `1.0.0` or greater
-* [Stagehand_FSM](https://github.com/piece/stagehand-fsm/wiki) `2.4.0` or greater
-* [Symfony Config component](http://symfony.com/doc/current/components/config/index.html) `2.7.0` or greater
-* [Symfony Console component](http://symfony.com/doc/current/components/console/index.html) `2.7.0` or greater
-* [Symfony DependencyInjection component](http://symfony.com/doc/current/components/dependency_injection/index.html) `2.7.0` or greater
-* [Symfony Form component](http://symfony.com/doc/current/components/form/index.html) `2.7.0` or greater
-* [Symfony FrameworkBundle](https://github.com/symfony/FrameworkBundle) `2.7.0` or greater
-* [Symfony HttpFoundation component](http://symfony.com/doc/current/components/http_foundation/index.html) `2.7.0` or greater
-* [Symfony HttpKernel component](http://symfony.com/doc/current/components/http_kernel/introduction.html) `2.7.0` or greater
-* [Symfony Routing component](http://symfony.com/doc/current/components/routing/index.html) `2.7.0` or greater
-* [Symfony Security component](http://symfony.com/doc/current/components/security/index.html) `2.7.0` or greater
-* [Symfony Validator component](https://github.com/symfony/Validator) `2.7.0` or greater
+* [Stagehand_FSM](https://github.com/piece/stagehand-fsm/wiki) `2.6.0` or greater
+* [Symfony Config component](http://symfony.com/doc/current/components/config/index.html) `2.8.0` or greater
+* [Symfony Console component](http://symfony.com/doc/current/components/console/index.html) `2.8.0` or greater
+* [Symfony DependencyInjection component](http://symfony.com/doc/current/components/dependency_injection/index.html) `2.8.0` or greater
+* [Symfony Form component](http://symfony.com/doc/current/components/form/index.html) `2.8.0` or greater
+* [Symfony FrameworkBundle](https://github.com/symfony/FrameworkBundle) `2.8.0` or greater
+* [Symfony HttpFoundation component](http://symfony.com/doc/current/components/http_foundation/index.html) `2.8.0` or greater
+* [Symfony HttpKernel component](http://symfony.com/doc/current/components/http_kernel/introduction.html) `2.8.0` or greater
+* [Symfony Routing component](http://symfony.com/doc/current/components/routing/index.html) `2.8.0` or greater
+* [Symfony Security component](http://symfony.com/doc/current/components/security/index.html) `2.8.0` or greater
+* [Symfony Validator component](https://github.com/symfony/Validator) `2.8.0` or greater
 
 ## Installation
 
@@ -41,13 +41,13 @@ First, add the dependency to `phpmentors/pageflower-bundle` into your `composer.
 Stable version:
 
 ```
-composer require phpmentors/pageflower-bundle "1.2.*"
+composer require phpmentors/pageflower-bundle "1.3.*"
 ```
 
 Development version:
 
 ```
-composer require phpmentors/pageflower-bundle "~1.3@dev"
+composer require phpmentors/pageflower-bundle "~1.4@dev"
 ```
 
 Second, add `PHPMentorsPageflowerBundle` into your bundles to register in `AppKernel::registerBundles()` as the following:
@@ -87,7 +87,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2014-2015 KUBO Atsuhiro, All rights reserved.
+Copyright (c) 2014-2015, 2018 Atsuhiro Kubo, All rights reserved.
 
 ## License
 
